@@ -17,7 +17,7 @@ Small experiments, class exercises, and open-source projects I took apart. Most 
 | [Object-detection](https://github.com/jiw3026/Object-detection) · [Image](https://github.com/jiw3026/Image) | Computer-vision exercises |
 | [RNDix_Tokenizer](https://github.com/jiw3026/RNDix_Tokenizer) | Learnable-tokenizer experiments (RNDIX research community) |
 | [2024-1-AI_and_ML](https://github.com/jiw3026/2024-1-AI_and_ML) · [IT_and_BA](https://github.com/jiw3026/IT_and_BA) | Course notebooks |
-| [langchain_bot](https://github.com/jiw3026/langchain_bot) · [Grad_chat](https://github.com/jiw3026/Grad_chat) · [Streamlit](https://github.com/jiw3026/Streamlit) · [nlp-app-streamlit](https://github.com/jiw3026/nlp-app-streamlit) | LLM chatbot and Streamlit app prototypes |
+| [Grad_chat](https://github.com/jiw3026/Grad_chat) · [Streamlit](https://github.com/jiw3026/Streamlit) · [nlp-app-streamlit](https://github.com/jiw3026/nlp-app-streamlit) | LLM chatbot and Streamlit app prototypes |
 
 ## 🔍 Open-source projects I forked to study
 
